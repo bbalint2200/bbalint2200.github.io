@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
-    <meta name="description" content="barta bálint linkjei — Instagram, TikTok, Discord és a zenék, amik mostanában pörögnek." />
+    <meta name="description" content="barta bálint linkjei — Threads, TikTok, Discord és a zenék, amik mostanában pörögnek." />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0d0f'/%3E%3Ctext x='32' y='45' font-family='Arial, sans-serif' font-size='36' font-weight='600' fill='%23f2f1ed' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E" />
     <title>Barta</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,8 +18,8 @@
         --line: #26262b;
         --line-hover: #3a3a41;
         --text: #f2f1ed;
-        --muted: #9c9a94;
-        --faint: #6d6b66;
+        --muted: #bcbab3;
+        --faint: #a8a69f;
         --green: #1ed760;
       }
 
@@ -68,7 +68,7 @@
 
       h1 {
         margin: 0;
-        font-size: 1.75rem;
+        font-size: 2rem;
         font-weight: 600;
         letter-spacing: -0.01em;
       }
@@ -76,7 +76,7 @@
       .tagline {
         margin: 0.5rem 0 0;
         color: var(--muted);
-        font-size: 0.9375rem;
+        font-size: 1.0625rem;
       }
 
       .tagline .sep { color: var(--faint); margin: 0 0.45em; }
@@ -94,8 +94,8 @@
         align-items: center;
         gap: 0.875rem;
         width: 100%;
-        min-height: 3.75rem;
-        padding: 0.75rem 1.125rem;
+        min-height: 4.25rem;
+        padding: 0.875rem 1.125rem;
         background: var(--panel);
         border: 1px solid var(--line);
         border-radius: 0.875rem;
@@ -132,22 +132,22 @@
       .link-name {
         display: block;
         font-weight: 500;
-        font-size: 1rem;
+        font-size: 1.125rem;
       }
 
       .link-handle {
         display: block;
         color: var(--muted);
         font-family: "IBM Plex Mono", ui-monospace, monospace;
-        font-size: 0.8125rem;
-        margin-top: 0.0625rem;
+        font-size: 0.9375rem;
+        margin-top: 0.125rem;
         overflow-wrap: anywhere;
       }
 
       .link-action {
         flex: none;
-        color: var(--faint);
-        font-size: 0.8125rem;
+        color: var(--muted);
+        font-size: 0.9375rem;
         display: inline-flex;
         align-items: center;
         gap: 0.375rem;
@@ -156,19 +156,7 @@
 
       .link-row:hover .link-action { color: var(--muted); }
 
-      .link-action svg { width: 1rem; height: 1rem; }
-
-      .link-row.copied .link-action { color: var(--green); }
-
-      .link-row.copied {
-        border-color: rgba(30, 215, 96, 0.45);
-        animation: copy-pulse 0.5s ease;
-      }
-
-      @keyframes copy-pulse {
-        0% { box-shadow: 0 0 0 0 rgba(30, 215, 96, 0.35); }
-        100% { box-shadow: 0 0 0 0.75rem rgba(30, 215, 96, 0); }
-      }
+      .link-action svg { width: 1.125rem; height: 1.125rem; }
 
       /* ---------- Zenék ---------- */
 
@@ -185,15 +173,15 @@
 
       h2 {
         margin: 0;
-        font-size: 1.0625rem;
+        font-size: 1.25rem;
         font-weight: 600;
       }
 
       .music-source {
-        color: var(--faint);
+        color: var(--muted);
         font-family: "IBM Plex Mono", ui-monospace, monospace;
-        font-size: 0.75rem;
-        letter-spacing: 0.04em;
+        font-size: 0.9375rem;
+        letter-spacing: 0.02em;
         display: inline-flex;
         align-items: center;
         gap: 0.4375rem;
@@ -201,8 +189,8 @@
 
       .music-source::before {
         content: "";
-        width: 0.4375rem;
-        height: 0.4375rem;
+        width: 0.5625rem;
+        height: 0.5625rem;
         border-radius: 50%;
         background: var(--green);
       }
@@ -217,7 +205,7 @@
         display: flex;
         align-items: center;
         gap: 0.875rem;
-        min-height: 4rem;
+        min-height: 4.5rem;
         padding: 0.625rem 0.5rem;
         border-bottom: 1px solid var(--line);
         color: var(--text);
@@ -237,8 +225,8 @@
       .track-cover {
         position: relative;
         flex: none;
-        width: 3rem;
-        height: 3rem;
+        width: 3.25rem;
+        height: 3.25rem;
         border-radius: 0.625rem;
         overflow: hidden;
         background: var(--panel-hover);
@@ -268,14 +256,14 @@
         left: 0.25rem;
         bottom: 0.25rem;
         z-index: 1;
-        padding: 0.0625rem 0.3125rem;
+        padding: 0.125rem 0.375rem;
         border-radius: 0.3125rem;
         background: rgba(10, 10, 12, 0.62);
         -webkit-backdrop-filter: blur(4px);
         backdrop-filter: blur(4px);
         color: #e8e6e1;
         font-family: "IBM Plex Mono", ui-monospace, monospace;
-        font-size: 0.625rem;
+        font-size: 0.875rem;
         line-height: 1.35;
         letter-spacing: 0.04em;
       }
@@ -285,13 +273,13 @@
       .track-title {
         display: block;
         font-weight: 500;
-        font-size: 1rem;
+        font-size: 1.0625rem;
       }
 
       .track-artist {
         display: block;
         color: var(--muted);
-        font-size: 0.875rem;
+        font-size: 1rem;
         margin-top: 0.0625rem;
       }
 
@@ -326,15 +314,15 @@
         display: flex;
         align-items: baseline;
         justify-content: space-between;
-        gap: 1rem;
+        flex-wrap: wrap;
+        gap: 0.375rem 1rem;
         padding-bottom: 0.875rem;
       }
 
       .gallery-hint {
-        color: var(--faint);
-        font-family: "IBM Plex Mono", ui-monospace, monospace;
-        font-size: 0.75rem;
-        letter-spacing: 0.04em;
+        color: var(--muted);
+        font-size: 0.9375rem;
+        text-align: right;
       }
 
       .gallery-frame {
@@ -390,15 +378,15 @@
         left: 0.75rem;
         bottom: 0.75rem;
         z-index: 2;
-        padding: 0.1875rem 0.5rem;
+        padding: 0.25rem 0.625rem;
         border-radius: 0.4375rem;
         background: rgba(10, 10, 12, 0.62);
         -webkit-backdrop-filter: blur(6px);
         backdrop-filter: blur(6px);
         color: #e8e6e1;
         font-family: "IBM Plex Mono", ui-monospace, monospace;
-        font-size: 0.6875rem;
-        letter-spacing: 0.06em;
+        font-size: 0.9375rem;
+        letter-spacing: 0.04em;
         pointer-events: none;
       }
 
@@ -555,10 +543,10 @@
         bottom: calc(1rem + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
         transform: translateX(-50%);
         z-index: 2;
-        color: var(--muted);
+        color: #e8e6e1;
         font-family: "IBM Plex Mono", ui-monospace, monospace;
-        font-size: 0.75rem;
-        letter-spacing: 0.06em;
+        font-size: 1rem;
+        letter-spacing: 0.04em;
         pointer-events: none;
       }
 
@@ -594,10 +582,10 @@
       /* ---------- Linkátmenet ---------- */
 
       .transition-overlay {
-        --c1: #d62976;
-        --c2: #962fbf;
-        --c3: #fa7e1e;
-        --accent: #d62976;
+        --c1: #d9d9d9;
+        --c2: #737373;
+        --c3: #a8a8a8;
+        --accent: #ffffff;
         position: fixed;
         inset: 0;
         z-index: 50;
@@ -621,6 +609,13 @@
         --c2: #1db954;
         --c3: #0f7a38;
         --accent: #1ed760;
+      }
+
+      .transition-overlay[data-platform="discord"] {
+        --c1: #5865f2;
+        --c2: #4752c4;
+        --c3: #7289da;
+        --accent: #5865f2;
       }
 
       .transition-overlay.is-active {
@@ -701,9 +696,10 @@
         place-items: center;
       }
 
-      .transition-overlay[data-platform="instagram"] .logo-instagram,
+      .transition-overlay[data-platform="threads"] .logo-threads,
       .transition-overlay[data-platform="tiktok"] .logo-tiktok,
-      .transition-overlay[data-platform="spotify"] .logo-spotify {
+      .transition-overlay[data-platform="spotify"] .logo-spotify,
+      .transition-overlay[data-platform="discord"] .logo-discord {
         display: grid;
       }
 
@@ -717,23 +713,14 @@
         100% { opacity: 1; transform: scale(1) rotate(0deg); }
       }
 
-      .logo-instagram {
+      .logo-threads {
         border-radius: 28%;
-        background: linear-gradient(45deg, #feda75 0%, #fa7e1e 28%, #d62976 55%, #962fbf 80%, #4f5bd5 100%);
-        box-shadow: 0 1.25rem 3rem rgba(214, 41, 118, 0.35);
+        background: #050505;
+        border: 1px solid rgba(255, 255, 255, 0.32);
+        box-shadow: 0 1.25rem 3rem rgba(255, 255, 255, 0.14);
       }
 
-      .transition-overlay.is-active .logo-instagram {
-        animation: logo-instagram-in 1s cubic-bezier(0.22, 1.4, 0.36, 1) 0.15s both;
-      }
-
-      @keyframes logo-instagram-in {
-        0% { opacity: 0; border-radius: 50%; transform: scale(0.4) rotate(-14deg); }
-        55% { opacity: 1; }
-        100% { opacity: 1; border-radius: 28%; transform: scale(1) rotate(0deg); }
-      }
-
-      .logo-instagram svg { width: 3.625rem; height: 3.625rem; color: #fff; }
+      .logo-threads svg { width: 3.875rem; height: 3.875rem; color: #fff; }
 
       .logo-tiktok { position: relative; }
 
@@ -762,6 +749,14 @@
         to { transform: translate(0.1875rem, -0.125rem); }
       }
 
+      .logo-discord {
+        border-radius: 28%;
+        background: #5865f2;
+        box-shadow: 0 1.25rem 3rem rgba(88, 101, 242, 0.35);
+      }
+
+      .logo-discord svg { width: 4.25rem; height: 4.25rem; color: #fff; }
+
       .logo-spotify svg { width: 6rem; height: 6rem; }
 
       .spotify-arc {
@@ -785,8 +780,8 @@
         margin: 0;
         color: var(--text);
         font-family: "IBM Plex Mono", ui-monospace, monospace;
-        font-size: 0.875rem;
-        letter-spacing: 0.06em;
+        font-size: 1rem;
+        letter-spacing: 0.04em;
         opacity: 0;
       }
 
@@ -833,10 +828,10 @@
       footer {
         margin-top: 3rem;
         text-align: center;
-        color: var(--faint);
+        color: var(--muted);
         font-family: "IBM Plex Mono", ui-monospace, monospace;
-        font-size: 0.75rem;
-        letter-spacing: 0.04em;
+        font-size: 0.9375rem;
+        letter-spacing: 0.02em;
       }
 
       .sr-only {
@@ -851,7 +846,6 @@
       @media (prefers-reduced-motion: reduce) {
         .link-row, .track, .link-action, .track-play, .track-cover img { transition: none; }
         .link-row:active { transform: none; }
-        .link-row.copied { animation: none; }
         .track:hover .track-cover img { transform: none; }
         .transition-overlay { display: none; }
         .gallery-track, .lightbox-track, .gallery-dot, .lightbox { transition: none; }
@@ -868,14 +862,14 @@
       </header>
 
       <nav class="links" aria-label="Közösségi linkek">
-        <a class="link-row" href="https://www.instagram.com/bbalint2200/" target="_blank" rel="noopener noreferrer" data-transition="instagram" data-transition-label="@bbalint2200">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-            <rect x="3" y="3" width="18" height="18" rx="5" />
-            <circle cx="12" cy="12" r="4" />
-            <circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none" />
+        <a class="link-row" href="https://www.threads.net/@bbalint2200" target="_blank" rel="noopener noreferrer" data-transition="threads" data-transition-label="@bbalint2200">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.6" stroke-dasharray="47 7.1" transform="rotate(-38 12 12)" />
+            <path d="M15.6 8.2v6.2c0 1 .8 1.7 1.8 1.6" />
+            <path d="M15.6 10.1c-.6-.8-1.5-1.3-2.6-1.3-2 0-3.5 1.5-3.5 3.4s1.5 3.4 3.5 3.4c1.1 0 2-.5 2.6-1.3" />
           </svg>
           <span class="link-text">
-            <span class="link-name">Instagram</span>
+            <span class="link-name">Threads</span>
             <span class="link-handle">@bbalint2200</span>
           </span>
           <span class="link-action" aria-hidden="true">
@@ -896,7 +890,7 @@
           </span>
         </a>
 
-        <button class="link-row" type="button" id="discord-copy" aria-describedby="discord-hint">
+        <a class="link-row" href="https://discord.com/users/1148180551329660928" target="_blank" rel="noopener noreferrer" data-transition="discord" data-transition-label="bbalin2200">
           <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M18.6 5.3A16.4 16.4 0 0 0 14.6 4l-.2.4c1.7.4 2.5.9 2.5.9a12.7 12.7 0 0 0-10.2 0s.8-.5 2.5-.9L9 4a16.4 16.4 0 0 0-4 1.3C2.5 9.1 2.3 12.8 2.6 16.4A16.6 16.6 0 0 0 7.7 19l.4-.6c-.8-.3-1.6-.7-2.3-1.2l.6-.4a11.9 11.9 0 0 0 10.8 0l.6.4c-.7.5-1.5.9-2.3 1.2l.4.6a16.6 16.6 0 0 0 5.1-2.6c.4-4.2-.5-7.8-2.4-11.1ZM8.7 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z" />
           </svg>
@@ -904,13 +898,10 @@
             <span class="link-name">Discord</span>
             <span class="link-handle">bbalin2200</span>
           </span>
-          <span class="link-action" id="discord-action">
-            <span id="discord-action-text">másolás</span>
-            <svg id="discord-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+          <span class="link-action" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8" /></svg>
           </span>
-        </button>
-        <span class="sr-only" id="discord-hint">Koppintásra a vágólapra másolja a Discord-felhasználónevet.</span>
-        <span class="sr-only" role="status" id="copy-status"></span>
+        </a>
       </nav>
 
       <section class="gallery" aria-labelledby="gallery-heading">
@@ -1041,17 +1032,17 @@
       <span class="lightbox-counter" id="lightbox-counter" aria-hidden="true">01 / 07</span>
     </div>
 
-    <div class="transition-overlay" id="transition-overlay" data-platform="instagram" aria-hidden="true">
+    <div class="transition-overlay" id="transition-overlay" data-platform="threads" aria-hidden="true">
       <div class="transition-bg"></div>
       <span class="orb orb-a"></span>
       <span class="orb orb-b"></span>
       <span class="orb orb-c"></span>
       <div class="transition-center">
-        <div class="transition-logo logo-instagram">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
-            <rect x="3" y="3" width="18" height="18" rx="5.2" />
-            <circle cx="12" cy="12" r="4.1" />
-            <circle cx="17.3" cy="6.7" r="0.7" fill="currentColor" stroke="none" />
+        <div class="transition-logo logo-threads">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.6" stroke-dasharray="47 7.1" transform="rotate(-38 12 12)" />
+            <path d="M15.6 8.2v6.2c0 1 .8 1.7 1.8 1.6" />
+            <path d="M15.6 10.1c-.6-.8-1.5-1.3-2.6-1.3-2 0-3.5 1.5-3.5 3.4s1.5 3.4 3.5 3.4c1.1 0 2-.5 2.6-1.3" />
           </svg>
         </div>
         <div class="transition-logo logo-tiktok">
@@ -1064,6 +1055,9 @@
           <span class="tt-layer tt-white">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.2 1.8 3.6 4.1 3.9v3c-1.6 0-3-.5-4.1-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.2 2.6-5.7 5.9-5.5v3.1c-1.5-.3-2.8.7-2.8 2.3 0 1.4 1.1 2.5 2.5 2.5 1.5 0 2.6-1.1 2.6-2.9V3h3.1Z" /></svg>
           </span>
+        </div>
+        <div class="transition-logo logo-discord">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.6 5.3A16.4 16.4 0 0 0 14.6 4l-.2.4c1.7.4 2.5.9 2.5.9a12.7 12.7 0 0 0-10.2 0s.8-.5 2.5-.9L9 4a16.4 16.4 0 0 0-4 1.3C2.5 9.1 2.3 12.8 2.6 16.4A16.6 16.6 0 0 0 7.7 19l.4-.6c-.8-.3-1.6-.7-2.3-1.2l.6-.4a11.9 11.9 0 0 0 10.8 0l.6.4c-.7.5-1.5.9-2.3 1.2l.4.6a16.6 16.6 0 0 0 5.1-2.6c.4-4.2-.5-7.8-2.4-11.1ZM8.7 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z" /></svg>
         </div>
         <div class="transition-logo logo-spotify">
           <svg viewBox="0 0 96 96" aria-hidden="true">
@@ -1081,64 +1075,6 @@
     </div>
 
     <script>
-      (function () {
-        var button = document.getElementById("discord-copy");
-        var actionText = document.getElementById("discord-action-text");
-        var actionIcon = document.getElementById("discord-action-icon");
-        var status = document.getElementById("copy-status");
-        var username = "bbalin2200";
-        var resetTimer = null;
-
-        var copyIcon = '<rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />';
-        var checkIcon = '<path d="M20 6L9 17l-5-5" />';
-
-        function showCopied() {
-          button.classList.add("copied");
-          actionText.textContent = "másolva";
-          actionIcon.innerHTML = checkIcon;
-          status.textContent = "A Discord-felhasználónév a vágólapra másolva: " + username;
-          if (resetTimer) clearTimeout(resetTimer);
-          resetTimer = setTimeout(function () {
-            button.classList.remove("copied");
-            actionText.textContent = "másolás";
-            actionIcon.innerHTML = copyIcon;
-            status.textContent = "";
-          }, 2200);
-        }
-
-        function showFailed() {
-          actionText.textContent = username;
-          status.textContent = "A másolás nem sikerült. A Discord-felhasználónév: " + username;
-          if (resetTimer) clearTimeout(resetTimer);
-          resetTimer = setTimeout(function () {
-            actionText.textContent = "másolás";
-            status.textContent = "";
-          }, 3000);
-        }
-
-        function fallbackCopy() {
-          var textarea = document.createElement("textarea");
-          textarea.value = username;
-          textarea.setAttribute("readonly", "");
-          textarea.style.position = "fixed";
-          textarea.style.opacity = "0";
-          document.body.appendChild(textarea);
-          textarea.select();
-          var ok = false;
-          try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
-          document.body.removeChild(textarea);
-          if (ok) { showCopied(); } else { showFailed(); }
-        }
-
-        button.addEventListener("click", function () {
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(username).then(showCopied, fallbackCopy);
-          } else {
-            fallbackCopy();
-          }
-        });
-      })();
-
       (function () {
         var overlay = document.getElementById("transition-overlay");
         var label = document.getElementById("transition-label");
